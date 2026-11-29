@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "deploy": {
+    "command": "docker compose -f deploy/docker/docker-compose.yml up -d",
+    "guide": "",
+    "verify": "",
+    "rollback": ""
+  },
+  "it": {
+    "command": "make test",
+    "guide": "",
+    "success_criteria": ""
+  },
+  "readiness": "pending",
+  "gaps": [
+    "Deploy: no verify command or post-deploy health/acceptance check is documented (README only says to open http://localhost:8088).",
+    "Deploy: no rollback procedure is documented; 'octop backup' is an upgrade backup, not a rollback.",
+    "Deploy: no target environment (host, cluster, registry, staging vs production) is defined, and multiple install/deploy methods exist with no single canonical SOP entrypoint.",
+    "Deploy: no credential/secret acquisition method for deployment is documented (only app-level bootstrap vars such as OCTOP_DEFAULT_PASSWORD).",
+    "Deploy: deploy/README.md is only a directory index; the docker/ and helm/octop/ guides are not among the allowed candidate files, so the full deployment procedure cannot be confirmed.",
+    "IT: no explicit acceptance criteria (success_criteria) are defined; the CI 'ship bar' (make all / make check-all) is a contribution gate, not a stated IT pass/fail criterion.",
+    "IT: no dedicated integration-test target environment or credential-acquisition method is documented; live tests (make test-live) depend on GitHub Actions secrets not described for a standalone IT run."
+  ]
+}
