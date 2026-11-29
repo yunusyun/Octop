@@ -1,0 +1,1492 @@
+{
+  "generator": "wally-codewiki",
+  "language": "zh-CN",
+  "workspaceMode": "single-repo",
+  "generatedAt": "2026-11-29T22:39:17Z",
+  "commitHash": "4999b14d41639134e0ad552c5735429624ccdf8f",
+  "checkedHead": "4999b14d41639134e0ad552c5735429624ccdf8f",
+  "worktreeStatus": "source-clean; only .wally/docs generated artifacts are new/modified",
+  "branch": "chore/wally-init-20261129-c27531",
+  "mode": "full",
+  "pageCount": 45,
+  "skippedHumanPages": [],
+  "driftWarnings": [],
+  "pageOrder": [
+    "INDEX.md",
+    "overview/glossary.md",
+    "overview/system-architecture.md",
+    "overview/business-architecture.md",
+    "overview/callchain-panorama.md",
+    "architecture/index.md",
+    "architecture/module-dep-matrix.md",
+    "architecture/api-service.md",
+    "architecture/agent-runtime.md",
+    "architecture/gateway-and-cron.md",
+    "architecture/data-and-adapter.md",
+    "architecture/dashboard-and-cli.md",
+    "integrations/index.md",
+    "integrations/topology-and-mapping.md",
+    "integrations/downstream/oauth-mcp.md",
+    "integrations/downstream/connector-gateway.md",
+    "integrations/downstream/skillhub-market.md",
+    "integrations/downstream/voice-tencent-cloud.md",
+    "integrations/downstream/cloud-bridge.md",
+    "integrations/downstream/backup-remote.md",
+    "integrations/downstream/tls-acme.md",
+    "integrations/downstream/model-providers-rerank.md",
+    "business/index.md",
+    "business/wf-chat-turn.md",
+    "business/wf-setup-wizard.md",
+    "business/wf-agent-lifecycle.md",
+    "business/wf-cron-delivery.md",
+    "business/wf-connector-oauth.md",
+    "business/wf-knowledge-rag.md",
+    "business/domain-models/index.md",
+    "business/domain-models/agent-thread.md",
+    "business/domain-models/user-config.md",
+    "contracts/api-reference.md",
+    "contracts/api/auth-and-users.md",
+    "contracts/api/agents-and-chat.md",
+    "contracts/api/knowledge-and-memory.md",
+    "contracts/api/integrations-and-channels.md",
+    "contracts/api/admin-system-workspace.md",
+    "contracts/error-codes.md",
+    "contracts/configuration.md",
+    "operations/dev-and-test.md",
+    "operations/deployment-and-runtime.md",
+    "operations/runbook-and-observability.md",
+    "operations/pitfalls-and-adr.md",
+    "operations/boundary.md"
+  ],
+  "fileToDocs": {
+    ".dockerignore": [
+      "operations/deployment-and-runtime.md"
+    ],
+    ".env.example": [
+      "contracts/configuration.md"
+    ],
+    ".github/workflows/ci.yml": [
+      "operations/dev-and-test.md"
+    ],
+    ".pre-commit-config.yaml": [
+      "operations/dev-and-test.md"
+    ],
+    "AGENTS.md": [
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/domain-models/index.md",
+      "integrations/downstream/model-providers-rerank.md",
+      "operations/boundary.md",
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/business-architecture.md",
+      "overview/system-architecture.md"
+    ],
+    "Makefile": [
+      "architecture/dashboard-and-cli.md",
+      "architecture/index.md",
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md"
+    ],
+    "README.md": [
+      "overview/business-architecture.md"
+    ],
+    "dashboard/src/api/config.ts": [
+      "architecture/dashboard-and-cli.md"
+    ],
+    "dashboard/src/api/request.ts": [
+      "architecture/dashboard-and-cli.md",
+      "architecture/index.md"
+    ],
+    "dashboard/src/routes/index.tsx": [
+      "architecture/dashboard-and-cli.md"
+    ],
+    "deploy/docker/Dockerfile": [
+      "operations/deployment-and-runtime.md"
+    ],
+    "deploy/docker/docker-compose.yml": [
+      "architecture/index.md",
+      "contracts/configuration.md",
+      "operations/deployment-and-runtime.md"
+    ],
+    "deploy/helm/octop/Chart.yaml": [
+      "operations/deployment-and-runtime.md"
+    ],
+    "deploy/helm/octop/values.yaml": [
+      "operations/deployment-and-runtime.md"
+    ],
+    "docs/adr/001-single-process-model.md": [
+      "operations/pitfalls-and-adr.md"
+    ],
+    "docs/adr/002-database-backends.md": [
+      "operations/pitfalls-and-adr.md"
+    ],
+    "docs/architecture.md": [
+      "overview/business-architecture.md"
+    ],
+    "mise.toml": [
+      "operations/dev-and-test.md"
+    ],
+    "pyproject.toml": [
+      "architecture/index.md",
+      "contracts/api-reference.md",
+      "integrations/downstream/model-providers-rerank.md",
+      "operations/boundary.md",
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md"
+    ],
+    "src/octop/api/app.py": [
+      "architecture/api-service.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/index.md",
+      "contracts/api-reference.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/tls-acme.md",
+      "integrations/index.md",
+      "operations/boundary.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/business-architecture.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop/api/deps.py": [
+      "architecture/api-service.md",
+      "contracts/api-reference.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop/api/middleware/jwt_auth.py": [
+      "architecture/api-service.md"
+    ],
+    "src/octop/api/middleware/setup_lockdown.py": [
+      "architecture/api-service.md",
+      "business/wf-setup-wizard.md",
+      "contracts/error-codes.md"
+    ],
+    "src/octop/api/openapi_meta.py": [
+      "contracts/api-reference.md"
+    ],
+    "src/octop/api/routers/admin.py": [
+      "contracts/api/admin-system-workspace.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "src/octop/api/routers/agents.py": [
+      "business/wf-agent-lifecycle.md",
+      "contracts/api/agents-and-chat.md"
+    ],
+    "src/octop/api/routers/auth.py": [
+      "contracts/api/auth-and-users.md"
+    ],
+    "src/octop/api/routers/backup.py": [
+      "contracts/api/admin-system-workspace.md"
+    ],
+    "src/octop/api/routers/channels.py": [
+      "contracts/api/integrations-and-channels.md"
+    ],
+    "src/octop/api/routers/chat/routes.py": [
+      "operations/pitfalls-and-adr.md"
+    ],
+    "src/octop/api/routers/chat/ws.py": [
+      "business/index.md",
+      "business/wf-chat-turn.md",
+      "contracts/api/agents-and-chat.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop/api/routers/connectors.py": [
+      "business/index.md",
+      "business/wf-connector-oauth.md",
+      "contracts/api/integrations-and-channels.md",
+      "integrations/downstream/oauth-mcp.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "src/octop/api/routers/cron.py": [
+      "contracts/api/integrations-and-channels.md"
+    ],
+    "src/octop/api/routers/experts.py": [
+      "contracts/api/agents-and-chat.md"
+    ],
+    "src/octop/api/routers/health.py": [
+      "architecture/api-service.md",
+      "contracts/api-reference.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "src/octop/api/routers/internal_mcp.py": [
+      "contracts/api/knowledge-and-memory.md"
+    ],
+    "src/octop/api/routers/knowledge_bases.py": [
+      "business/wf-knowledge-rag.md",
+      "contracts/api/knowledge-and-memory.md"
+    ],
+    "src/octop/api/routers/memory.py": [
+      "contracts/api/knowledge-and-memory.md"
+    ],
+    "src/octop/api/routers/observability.py": [
+      "operations/runbook-and-observability.md"
+    ],
+    "src/octop/api/routers/setup.py": [
+      "business/index.md",
+      "business/wf-setup-wizard.md",
+      "contracts/api/auth-and-users.md"
+    ],
+    "src/octop/api/routers/users.py": [
+      "contracts/api/auth-and-users.md"
+    ],
+    "src/octop/api/routers/workspace.py": [
+      "contracts/api/admin-system-workspace.md"
+    ],
+    "src/octop/cli/main.py": [
+      "architecture/dashboard-and-cli.md",
+      "architecture/index.md",
+      "contracts/api-reference.md"
+    ],
+    "src/octop/cli/registry.py": [
+      "architecture/dashboard-and-cli.md",
+      "contracts/api-reference.md"
+    ],
+    "src/octop/config.py": [
+      "architecture/data-and-adapter.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/domain-models/user-config.md",
+      "business/wf-cron-delivery.md",
+      "business/wf-knowledge-rag.md",
+      "business/wf-setup-wizard.md",
+      "contracts/configuration.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/backup-remote.md",
+      "integrations/downstream/model-providers-rerank.md",
+      "operations/boundary.md",
+      "operations/deployment-and-runtime.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/glossary.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop/infra/agents/manager.py": [
+      "architecture/agent-runtime.md",
+      "business/index.md",
+      "business/wf-agent-lifecycle.md",
+      "business/wf-chat-turn.md",
+      "operations/boundary.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop/infra/app_config.py": [
+      "business/domain-models/user-config.md",
+      "contracts/configuration.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "src/octop/infra/backend/adapter.py": [
+      "architecture/data-and-adapter.md"
+    ],
+    "src/octop/infra/backend/resolver.py": [
+      "architecture/agent-runtime.md",
+      "architecture/data-and-adapter.md",
+      "business/wf-agent-lifecycle.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop/infra/backup/remote/providers/dropbox.py": [
+      "integrations/downstream/backup-remote.md"
+    ],
+    "src/octop/infra/backup/remote/providers/s3.py": [
+      "integrations/downstream/backup-remote.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "src/octop/infra/backup/remote/providers/webdav.py": [
+      "integrations/downstream/backup-remote.md"
+    ],
+    "src/octop/infra/bridge/local_workspace.py": [
+      "integrations/downstream/cloud-bridge.md"
+    ],
+    "src/octop/infra/bridge/manager.py": [
+      "integrations/downstream/cloud-bridge.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop/infra/bridge/peer_turn.py": [
+      "integrations/downstream/cloud-bridge.md"
+    ],
+    "src/octop/infra/bridge/transport.py": [
+      "integrations/downstream/cloud-bridge.md"
+    ],
+    "src/octop/infra/cloud/tencent.py": [
+      "integrations/downstream/voice-tencent-cloud.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "src/octop/infra/connectors/builder.py": [
+      "integrations/downstream/oauth-mcp.md"
+    ],
+    "src/octop/infra/connectors/catalog.py": [
+      "business/wf-connector-oauth.md",
+      "integrations/downstream/oauth-mcp.md"
+    ],
+    "src/octop/infra/connectors/crypto.py": [
+      "business/wf-connector-oauth.md"
+    ],
+    "src/octop/infra/connectors/gateway/adapters/baidu_map.py": [
+      "integrations/downstream/connector-gateway.md"
+    ],
+    "src/octop/infra/connectors/gateway/adapters/gitea.py": [
+      "integrations/downstream/connector-gateway.md"
+    ],
+    "src/octop/infra/connectors/gateway/adapters/ragflow.py": [
+      "integrations/downstream/connector-gateway.md"
+    ],
+    "src/octop/infra/connectors/gateway/adapters/tencent_news.py": [
+      "integrations/downstream/connector-gateway.md"
+    ],
+    "src/octop/infra/connectors/gateway/adapters/wechat_reading.py": [
+      "integrations/downstream/connector-gateway.md"
+    ],
+    "src/octop/infra/connectors/gateway/cli_runner.py": [
+      "integrations/downstream/connector-gateway.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop/infra/connectors/gateway/protocol.py": [
+      "integrations/downstream/connector-gateway.md",
+      "integrations/downstream/oauth-mcp.md"
+    ],
+    "src/octop/infra/connectors/oauth/mcp.py": [
+      "business/wf-connector-oauth.md",
+      "integrations/downstream/oauth-mcp.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "src/octop/infra/connectors/oauth/registry.py": [
+      "business/wf-connector-oauth.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "src/octop/infra/connectors/qcc.py": [
+      "integrations/downstream/oauth-mcp.md",
+      "operations/boundary.md"
+    ],
+    "src/octop/infra/cron/delivery.py": [
+      "architecture/gateway-and-cron.md",
+      "business/index.md",
+      "business/wf-cron-delivery.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop/infra/cron/manager.py": [
+      "architecture/gateway-and-cron.md",
+      "business/wf-cron-delivery.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop/infra/cron/task_type.py": [
+      "architecture/gateway-and-cron.md",
+      "business/wf-cron-delivery.md",
+      "overview/glossary.md"
+    ],
+    "src/octop/infra/db/migrations/001_initial.sql": [
+      "architecture/data-and-adapter.md",
+      "business/domain-models/agent-thread.md",
+      "business/domain-models/index.md",
+      "business/domain-models/user-config.md",
+      "business/wf-agent-lifecycle.md",
+      "business/wf-connector-oauth.md",
+      "business/wf-cron-delivery.md",
+      "business/wf-setup-wizard.md",
+      "integrations/downstream/model-providers-rerank.md",
+      "overview/glossary.md"
+    ],
+    "src/octop/infra/db/migrations/005_shared_experts_sso_knowledge.sql": [
+      "business/domain-models/index.md",
+      "business/wf-knowledge-rag.md"
+    ],
+    "src/octop/infra/db/migrations/009_user_invites.sql": [
+      "business/domain-models/user-config.md"
+    ],
+    "src/octop/infra/db/migrations/010_thread_message_projection.sql": [
+      "business/domain-models/agent-thread.md"
+    ],
+    "src/octop/infra/db/migrations/012_trajectory_events.sql": [
+      "business/domain-models/agent-thread.md"
+    ],
+    "src/octop/infra/db/migrations/014_user_policy.sql": [
+      "business/domain-models/user-config.md"
+    ],
+    "src/octop/infra/db/migrations/018_user_role.sql": [
+      "business/domain-models/user-config.md"
+    ],
+    "src/octop/infra/db/migrations/026_invite_redemptions.sql": [
+      "business/domain-models/index.md"
+    ],
+    "src/octop/infra/db/repos/connectors.py": [
+      "operations/pitfalls-and-adr.md"
+    ],
+    "src/octop/infra/db/services.py": [
+      "architecture/data-and-adapter.md",
+      "architecture/module-dep-matrix.md",
+      "business/domain-models/agent-thread.md",
+      "business/domain-models/index.md",
+      "overview/business-architecture.md",
+      "overview/glossary.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop/infra/errors.py": [
+      "business/wf-agent-lifecycle.md",
+      "business/wf-chat-turn.md",
+      "business/wf-connector-oauth.md",
+      "business/wf-cron-delivery.md",
+      "business/wf-knowledge-rag.md",
+      "business/wf-setup-wizard.md",
+      "contracts/api-reference.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/skillhub-market.md",
+      "overview/glossary.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop/infra/extensions.py": [
+      "operations/boundary.md"
+    ],
+    "src/octop/infra/gateway/gateway.py": [
+      "architecture/gateway-and-cron.md",
+      "business/wf-chat-turn.md",
+      "overview/business-architecture.md"
+    ],
+    "src/octop/infra/gateway/process/processor.py": [
+      "architecture/agent-runtime.md",
+      "business/wf-chat-turn.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop/infra/gateway/threads.py": [
+      "business/domain-models/agent-thread.md",
+      "business/wf-chat-turn.md",
+      "overview/glossary.md"
+    ],
+    "src/octop/infra/knowledge/rerank.py": [
+      "business/index.md",
+      "business/wf-knowledge-rag.md",
+      "integrations/downstream/model-providers-rerank.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "src/octop/infra/market/http.py": [
+      "contracts/configuration.md",
+      "integrations/downstream/skillhub-market.md",
+      "integrations/index.md"
+    ],
+    "src/octop/infra/metrics.py": [
+      "operations/runbook-and-observability.md"
+    ],
+    "src/octop/infra/server.py": [
+      "architecture/agent-runtime.md",
+      "architecture/gateway-and-cron.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/index.md",
+      "business/wf-agent-lifecycle.md",
+      "business/wf-setup-wizard.md",
+      "contracts/error-codes.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/glossary.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop/infra/setup/tls/acme_issue.py": [
+      "integrations/downstream/tls-acme.md",
+      "integrations/index.md",
+      "operations/boundary.md"
+    ],
+    "src/octop/infra/setup/tls/challenge.py": [
+      "integrations/downstream/tls-acme.md"
+    ],
+    "src/octop/infra/setup/tls/http_companion.py": [
+      "integrations/downstream/tls-acme.md"
+    ],
+    "src/octop/infra/setup/tls/listeners.py": [
+      "integrations/downstream/tls-acme.md"
+    ],
+    "src/octop/infra/setup/tls/preflight.py": [
+      "integrations/downstream/tls-acme.md",
+      "integrations/downstream/voice-tencent-cloud.md"
+    ],
+    "src/octop/infra/skills/skillhub_common.py": [
+      "contracts/configuration.md",
+      "integrations/downstream/skillhub-market.md"
+    ],
+    "src/octop/infra/skills/skillhub_market.py": [
+      "integrations/downstream/skillhub-market.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "src/octop/infra/users/permissions.py": [
+      "operations/pitfalls-and-adr.md"
+    ],
+    "src/octop/infra/utils/paths.py": [
+      "contracts/configuration.md",
+      "operations/boundary.md"
+    ],
+    "src/octop/infra/utils/search_probe.py": [
+      "integrations/downstream/skillhub-market.md"
+    ],
+    "src/octop/infra/utils/ssrf_guard.py": [
+      "contracts/configuration.md",
+      "integrations/downstream/oauth-mcp.md",
+      "integrations/index.md"
+    ],
+    "src/octop/infra/utils/tencent_asr_sign.py": [
+      "integrations/downstream/voice-tencent-cloud.md"
+    ],
+    "src/octop/infra/voice/adapters.py": [
+      "integrations/downstream/voice-tencent-cloud.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "src/octop/infra/voice/realtime.py": [
+      "integrations/downstream/voice-tencent-cloud.md"
+    ],
+    "src/octop/launch.py": [
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/cloud-bridge.md",
+      "integrations/downstream/tls-acme.md",
+      "operations/deployment-and-runtime.md",
+      "operations/runbook-and-observability.md",
+      "overview/callchain-panorama.md",
+      "overview/system-architecture.md"
+    ],
+    "tests/conftest.py": [
+      "operations/dev-and-test.md"
+    ],
+    "tests/integration/conftest.py": [
+      "operations/dev-and-test.md"
+    ]
+  },
+  "repoDeps": [],
+  "moduleTree": [
+    {
+      "page": "overview/glossary.md",
+      "sourcePaths": [
+        "src/octop/config.py",
+        "src/octop/infra/errors.py",
+        "src/octop/infra/server.py",
+        "src/octop/infra/db/services.py",
+        "src/octop/infra/cron/task_type.py",
+        "src/octop/infra/gateway/threads.py",
+        "src/octop/infra/db/migrations/001_initial.sql"
+      ],
+      "dependsOn": [
+        "INDEX.md"
+      ],
+      "usedBy": [
+        "business/domain-models/index.md",
+        "contracts/error-codes.md"
+      ]
+    },
+    {
+      "page": "overview/system-architecture.md",
+      "sourcePaths": [
+        "src/octop/launch.py",
+        "src/octop/api/app.py",
+        "src/octop/infra/server.py",
+        "src/octop/config.py",
+        "src/octop/api/deps.py",
+        "src/octop/infra/db/services.py",
+        "src/octop/infra/backend/resolver.py",
+        "src/octop/infra/errors.py",
+        "AGENTS.md"
+      ],
+      "dependsOn": [
+        "INDEX.md"
+      ],
+      "usedBy": [
+        "architecture/index.md",
+        "integrations/index.md",
+        "business/index.md"
+      ]
+    },
+    {
+      "page": "overview/business-architecture.md",
+      "sourcePaths": [
+        "README.md",
+        "AGENTS.md",
+        "docs/architecture.md",
+        "src/octop/api/app.py",
+        "src/octop/infra/server.py",
+        "src/octop/infra/agents/manager.py",
+        "src/octop/infra/gateway/gateway.py",
+        "src/octop/infra/cron/manager.py",
+        "src/octop/infra/db/services.py"
+      ],
+      "dependsOn": [
+        "INDEX.md"
+      ],
+      "usedBy": [
+        "business/index.md",
+        "business/domain-models/index.md",
+        "overview/callchain-panorama.md"
+      ]
+    },
+    {
+      "page": "overview/callchain-panorama.md",
+      "sourcePaths": [
+        "src/octop/api/routers/chat/ws.py",
+        "src/octop/infra/gateway/process/processor.py",
+        "src/octop/infra/agents/manager.py",
+        "src/octop/infra/cron/delivery.py",
+        "src/octop/infra/cron/manager.py",
+        "src/octop/infra/bridge/manager.py",
+        "src/octop/infra/connectors/gateway/cli_runner.py",
+        "src/octop/infra/server.py",
+        "src/octop/launch.py"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "integrations/topology-and-mapping.md",
+        "contracts/error-codes.md",
+        "operations/runbook-and-observability.md"
+      ]
+    },
+    {
+      "page": "architecture/index.md",
+      "sourcePaths": [
+        "AGENTS.md",
+        "pyproject.toml",
+        "Makefile",
+        "src/octop/config.py",
+        "src/octop/launch.py",
+        "src/octop/api/app.py",
+        "src/octop/cli/main.py",
+        "src/octop/infra/server.py",
+        "dashboard/src/api/request.ts",
+        "deploy/docker/docker-compose.yml"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "architecture/module-dep-matrix.md",
+        "architecture/api-service.md",
+        "architecture/agent-runtime.md",
+        "architecture/gateway-and-cron.md",
+        "architecture/data-and-adapter.md",
+        "architecture/dashboard-and-cli.md"
+      ]
+    },
+    {
+      "page": "architecture/module-dep-matrix.md",
+      "sourcePaths": [
+        "AGENTS.md",
+        "src/octop/api/app.py",
+        "src/octop/infra/server.py",
+        "src/octop/infra/db/services.py",
+        "src/octop/launch.py",
+        "src/octop/config.py"
+      ],
+      "dependsOn": [
+        "architecture/index.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "operations/pitfalls-and-adr.md",
+        "operations/dev-and-test.md"
+      ]
+    },
+    {
+      "page": "architecture/api-service.md",
+      "sourcePaths": [
+        "src/octop/api/app.py",
+        "src/octop/api/deps.py",
+        "src/octop/api/middleware/jwt_auth.py",
+        "src/octop/api/middleware/setup_lockdown.py",
+        "src/octop/api/routers/health.py"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md"
+      ],
+      "usedBy": [
+        "architecture/agent-runtime.md",
+        "architecture/data-and-adapter.md",
+        "integrations/index.md"
+      ]
+    },
+    {
+      "page": "architecture/agent-runtime.md",
+      "sourcePaths": [
+        "src/octop/infra/agents/manager.py",
+        "src/octop/infra/gateway/process/processor.py",
+        "src/octop/infra/server.py",
+        "src/octop/infra/backend/resolver.py"
+      ],
+      "dependsOn": [
+        "architecture/api-service.md",
+        "architecture/gateway-and-cron.md"
+      ],
+      "usedBy": [
+        "architecture/data-and-adapter.md",
+        "business/wf-chat-turn.md",
+        "integrations/downstream/model-providers-rerank.md"
+      ]
+    },
+    {
+      "page": "architecture/gateway-and-cron.md",
+      "sourcePaths": [
+        "src/octop/infra/cron/manager.py",
+        "src/octop/infra/cron/delivery.py",
+        "src/octop/infra/cron/task_type.py",
+        "src/octop/infra/gateway/gateway.py",
+        "src/octop/infra/server.py"
+      ],
+      "dependsOn": [
+        "architecture/api-service.md",
+        "contracts/configuration.md"
+      ],
+      "usedBy": [
+        "architecture/agent-runtime.md",
+        "business/wf-cron-delivery.md",
+        "operations/runbook-and-observability.md"
+      ]
+    },
+    {
+      "page": "architecture/data-and-adapter.md",
+      "sourcePaths": [
+        "src/octop/infra/db/services.py",
+        "src/octop/infra/db/migrations/001_initial.sql",
+        "src/octop/infra/backend/adapter.py",
+        "src/octop/infra/backend/resolver.py",
+        "src/octop/config.py"
+      ],
+      "dependsOn": [
+        "architecture/agent-runtime.md",
+        "architecture/api-service.md"
+      ],
+      "usedBy": [
+        "integrations/index.md",
+        "business/domain-models/index.md",
+        "operations/deployment-and-runtime.md"
+      ]
+    },
+    {
+      "page": "architecture/dashboard-and-cli.md",
+      "sourcePaths": [
+        "dashboard/src/api/request.ts",
+        "dashboard/src/api/config.ts",
+        "dashboard/src/routes/index.tsx",
+        "src/octop/cli/main.py",
+        "src/octop/cli/registry.py",
+        "Makefile"
+      ],
+      "dependsOn": [
+        "INDEX.md"
+      ],
+      "usedBy": [
+        "contracts/api-reference.md",
+        "operations/dev-and-test.md"
+      ]
+    },
+    {
+      "page": "integrations/index.md",
+      "sourcePaths": [
+        "src/octop/api/app.py",
+        "src/octop/infra/utils/ssrf_guard.py",
+        "src/octop/infra/connectors/oauth/mcp.py",
+        "src/octop/infra/voice/adapters.py",
+        "src/octop/infra/knowledge/rerank.py",
+        "src/octop/infra/bridge/manager.py",
+        "src/octop/infra/backup/remote/providers/s3.py",
+        "src/octop/infra/skills/skillhub_market.py",
+        "src/octop/infra/setup/tls/acme_issue.py",
+        "src/octop/infra/cloud/tencent.py",
+        "src/octop/infra/market/http.py"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "integrations/topology-and-mapping.md",
+        "integrations/downstream/oauth-mcp.md",
+        "integrations/downstream/connector-gateway.md",
+        "integrations/downstream/skillhub-market.md",
+        "integrations/downstream/voice-tencent-cloud.md",
+        "integrations/downstream/cloud-bridge.md",
+        "integrations/downstream/backup-remote.md",
+        "integrations/downstream/tls-acme.md",
+        "integrations/downstream/model-providers-rerank.md"
+      ]
+    },
+    {
+      "page": "integrations/topology-and-mapping.md",
+      "sourcePaths": [
+        "src/octop/api/routers/connectors.py",
+        "src/octop/infra/connectors/oauth/mcp.py",
+        "src/octop/infra/connectors/oauth/registry.py",
+        "src/octop/infra/skills/skillhub_market.py",
+        "src/octop/infra/voice/adapters.py",
+        "src/octop/infra/knowledge/rerank.py",
+        "src/octop/infra/bridge/manager.py",
+        "src/octop/infra/cloud/tencent.py",
+        "src/octop/infra/backup/remote/providers/s3.py"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "integrations/index.md"
+      ],
+      "usedBy": [
+        "integrations/downstream/oauth-mcp.md",
+        "integrations/downstream/skillhub-market.md",
+        "integrations/downstream/voice-tencent-cloud.md",
+        "integrations/downstream/cloud-bridge.md",
+        "integrations/downstream/backup-remote.md",
+        "integrations/downstream/model-providers-rerank.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/oauth-mcp.md",
+      "sourcePaths": [
+        "src/octop/infra/connectors/oauth/mcp.py",
+        "src/octop/infra/connectors/catalog.py",
+        "src/octop/infra/connectors/builder.py",
+        "src/octop/infra/connectors/qcc.py",
+        "src/octop/infra/connectors/gateway/protocol.py",
+        "src/octop/infra/utils/ssrf_guard.py",
+        "src/octop/api/routers/connectors.py"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "integrations/downstream/connector-gateway.md",
+      "sourcePaths": [
+        "src/octop/infra/connectors/gateway/adapters/gitea.py",
+        "src/octop/infra/connectors/gateway/adapters/ragflow.py",
+        "src/octop/infra/connectors/gateway/adapters/tencent_news.py",
+        "src/octop/infra/connectors/gateway/adapters/wechat_reading.py",
+        "src/octop/infra/connectors/gateway/adapters/baidu_map.py",
+        "src/octop/infra/connectors/gateway/protocol.py",
+        "src/octop/infra/connectors/gateway/cli_runner.py"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "integrations/downstream/skillhub-market.md",
+      "sourcePaths": [
+        "src/octop/infra/skills/skillhub_market.py",
+        "src/octop/infra/skills/skillhub_common.py",
+        "src/octop/infra/market/http.py",
+        "src/octop/infra/utils/search_probe.py",
+        "src/octop/infra/errors.py"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "integrations/downstream/voice-tencent-cloud.md",
+      "sourcePaths": [
+        "src/octop/infra/voice/adapters.py",
+        "src/octop/infra/voice/realtime.py",
+        "src/octop/infra/utils/tencent_asr_sign.py",
+        "src/octop/infra/cloud/tencent.py",
+        "src/octop/infra/setup/tls/preflight.py"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "integrations/downstream/cloud-bridge.md",
+      "sourcePaths": [
+        "src/octop/infra/bridge/manager.py",
+        "src/octop/infra/bridge/transport.py",
+        "src/octop/infra/bridge/peer_turn.py",
+        "src/octop/infra/bridge/local_workspace.py",
+        "src/octop/launch.py"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "integrations/downstream/backup-remote.md",
+      "sourcePaths": [
+        "src/octop/infra/backup/remote/providers/s3.py",
+        "src/octop/infra/backup/remote/providers/webdav.py",
+        "src/octop/infra/backup/remote/providers/dropbox.py",
+        "src/octop/config.py"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "integrations/downstream/tls-acme.md",
+      "sourcePaths": [
+        "src/octop/infra/setup/tls/acme_issue.py",
+        "src/octop/infra/setup/tls/challenge.py",
+        "src/octop/infra/setup/tls/http_companion.py",
+        "src/octop/infra/setup/tls/listeners.py",
+        "src/octop/infra/setup/tls/preflight.py",
+        "src/octop/api/app.py",
+        "src/octop/launch.py"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "integrations/downstream/model-providers-rerank.md",
+      "sourcePaths": [
+        "src/octop/infra/knowledge/rerank.py",
+        "src/octop/infra/db/migrations/001_initial.sql",
+        "src/octop/config.py",
+        "pyproject.toml",
+        "AGENTS.md"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "business/index.md",
+      "sourcePaths": [
+        "src/octop/api/app.py",
+        "src/octop/infra/server.py",
+        "src/octop/api/routers/setup.py",
+        "src/octop/api/routers/chat/ws.py",
+        "src/octop/infra/agents/manager.py",
+        "src/octop/infra/cron/delivery.py",
+        "src/octop/api/routers/connectors.py",
+        "src/octop/infra/knowledge/rerank.py"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/business-architecture.md"
+      ],
+      "usedBy": [
+        "business/wf-chat-turn.md",
+        "business/wf-setup-wizard.md",
+        "business/wf-agent-lifecycle.md",
+        "business/wf-cron-delivery.md",
+        "business/wf-connector-oauth.md",
+        "business/wf-knowledge-rag.md",
+        "business/domain-models/index.md",
+        "contracts/api-reference.md"
+      ]
+    },
+    {
+      "page": "business/wf-chat-turn.md",
+      "sourcePaths": [
+        "src/octop/api/routers/chat/ws.py",
+        "src/octop/infra/gateway/process/processor.py",
+        "src/octop/infra/gateway/threads.py",
+        "src/octop/infra/agents/manager.py",
+        "src/octop/infra/gateway/gateway.py",
+        "src/octop/infra/errors.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "contracts/api-reference.md"
+      ],
+      "usedBy": [
+        "integrations/downstream/model-providers-rerank.md",
+        "business/domain-models/agent-thread.md",
+        "contracts/error-codes.md"
+      ]
+    },
+    {
+      "page": "business/wf-setup-wizard.md",
+      "sourcePaths": [
+        "src/octop/api/routers/setup.py",
+        "src/octop/api/middleware/setup_lockdown.py",
+        "src/octop/infra/server.py",
+        "src/octop/config.py",
+        "src/octop/infra/db/migrations/001_initial.sql",
+        "src/octop/infra/errors.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "contracts/api-reference.md"
+      ],
+      "usedBy": [
+        "architecture/data-and-adapter.md",
+        "contracts/configuration.md",
+        "contracts/error-codes.md"
+      ]
+    },
+    {
+      "page": "business/wf-agent-lifecycle.md",
+      "sourcePaths": [
+        "src/octop/api/routers/agents.py",
+        "src/octop/infra/agents/manager.py",
+        "src/octop/infra/server.py",
+        "src/octop/infra/db/migrations/001_initial.sql",
+        "src/octop/infra/backend/resolver.py",
+        "src/octop/infra/errors.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "contracts/api-reference.md"
+      ],
+      "usedBy": [
+        "architecture/agent-runtime.md",
+        "business/domain-models/agent-thread.md",
+        "integrations/downstream/model-providers-rerank.md"
+      ]
+    },
+    {
+      "page": "business/wf-cron-delivery.md",
+      "sourcePaths": [
+        "src/octop/infra/cron/manager.py",
+        "src/octop/infra/cron/delivery.py",
+        "src/octop/infra/cron/task_type.py",
+        "src/octop/infra/db/migrations/001_initial.sql",
+        "src/octop/config.py",
+        "src/octop/infra/errors.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "contracts/api-reference.md"
+      ],
+      "usedBy": [
+        "architecture/gateway-and-cron.md",
+        "business/domain-models/agent-thread.md",
+        "contracts/configuration.md"
+      ]
+    },
+    {
+      "page": "business/wf-connector-oauth.md",
+      "sourcePaths": [
+        "src/octop/api/routers/connectors.py",
+        "src/octop/infra/connectors/oauth/registry.py",
+        "src/octop/infra/connectors/oauth/mcp.py",
+        "src/octop/infra/connectors/catalog.py",
+        "src/octop/infra/connectors/crypto.py",
+        "src/octop/infra/db/migrations/001_initial.sql",
+        "src/octop/infra/errors.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "contracts/api-reference.md"
+      ],
+      "usedBy": [
+        "integrations/downstream/oauth-mcp.md",
+        "integrations/topology-and-mapping.md",
+        "contracts/error-codes.md"
+      ]
+    },
+    {
+      "page": "business/wf-knowledge-rag.md",
+      "sourcePaths": [
+        "src/octop/api/routers/knowledge_bases.py",
+        "src/octop/infra/knowledge/rerank.py",
+        "src/octop/infra/db/migrations/005_shared_experts_sso_knowledge.sql",
+        "src/octop/infra/errors.py",
+        "src/octop/config.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "contracts/api-reference.md"
+      ],
+      "usedBy": [
+        "integrations/downstream/model-providers-rerank.md",
+        "business/domain-models/index.md",
+        "contracts/error-codes.md"
+      ]
+    },
+    {
+      "page": "business/domain-models/index.md",
+      "sourcePaths": [
+        "src/octop/infra/db/migrations/001_initial.sql",
+        "src/octop/infra/db/migrations/005_shared_experts_sso_knowledge.sql",
+        "src/octop/infra/db/services.py",
+        "src/octop/infra/db/migrations/026_invite_redemptions.sql",
+        "AGENTS.md"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "overview/glossary.md"
+      ],
+      "usedBy": [
+        "business/domain-models/agent-thread.md",
+        "business/domain-models/user-config.md",
+        "architecture/data-and-adapter.md"
+      ]
+    },
+    {
+      "page": "business/domain-models/agent-thread.md",
+      "sourcePaths": [
+        "src/octop/infra/db/migrations/001_initial.sql",
+        "src/octop/infra/db/migrations/010_thread_message_projection.sql",
+        "src/octop/infra/db/migrations/012_trajectory_events.sql",
+        "src/octop/infra/gateway/threads.py",
+        "src/octop/infra/db/services.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "business/domain-models/index.md"
+      ],
+      "usedBy": [
+        "business/wf-chat-turn.md",
+        "business/wf-cron-delivery.md",
+        "architecture/agent-runtime.md"
+      ]
+    },
+    {
+      "page": "business/domain-models/user-config.md",
+      "sourcePaths": [
+        "src/octop/infra/db/migrations/001_initial.sql",
+        "src/octop/infra/db/migrations/009_user_invites.sql",
+        "src/octop/infra/db/migrations/014_user_policy.sql",
+        "src/octop/infra/db/migrations/018_user_role.sql",
+        "src/octop/config.py",
+        "src/octop/infra/app_config.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "business/domain-models/index.md"
+      ],
+      "usedBy": [
+        "contracts/configuration.md",
+        "contracts/error-codes.md",
+        "business/wf-setup-wizard.md"
+      ]
+    },
+    {
+      "page": "contracts/api-reference.md",
+      "sourcePaths": [
+        "src/octop/api/app.py",
+        "src/octop/api/deps.py",
+        "src/octop/api/openapi_meta.py",
+        "src/octop/api/routers/health.py",
+        "src/octop/infra/errors.py",
+        "src/octop/cli/main.py",
+        "src/octop/cli/registry.py",
+        "pyproject.toml"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "contracts/api/auth-and-users.md",
+        "contracts/api/agents-and-chat.md",
+        "contracts/api/knowledge-and-memory.md",
+        "contracts/api/integrations-and-channels.md",
+        "contracts/api/admin-system-workspace.md",
+        "contracts/error-codes.md",
+        "integrations/topology-and-mapping.md"
+      ]
+    },
+    {
+      "page": "contracts/api/auth-and-users.md",
+      "sourcePaths": [
+        "src/octop/api/routers/auth.py",
+        "src/octop/api/routers/setup.py",
+        "src/octop/api/routers/users.py"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "INDEX.md"
+      ],
+      "usedBy": [
+        "contracts/error-codes.md",
+        "contracts/configuration.md"
+      ]
+    },
+    {
+      "page": "contracts/api/agents-and-chat.md",
+      "sourcePaths": [
+        "src/octop/api/routers/agents.py",
+        "src/octop/api/routers/chat/ws.py",
+        "src/octop/api/routers/experts.py"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "INDEX.md"
+      ],
+      "usedBy": [
+        "contracts/error-codes.md",
+        "contracts/configuration.md"
+      ]
+    },
+    {
+      "page": "contracts/api/knowledge-and-memory.md",
+      "sourcePaths": [
+        "src/octop/api/routers/knowledge_bases.py",
+        "src/octop/api/routers/internal_mcp.py",
+        "src/octop/api/routers/memory.py"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "INDEX.md"
+      ],
+      "usedBy": [
+        "contracts/error-codes.md",
+        "contracts/configuration.md"
+      ]
+    },
+    {
+      "page": "contracts/api/integrations-and-channels.md",
+      "sourcePaths": [
+        "src/octop/api/routers/connectors.py",
+        "src/octop/api/routers/channels.py",
+        "src/octop/api/routers/cron.py"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "INDEX.md"
+      ],
+      "usedBy": [
+        "contracts/error-codes.md",
+        "contracts/configuration.md"
+      ]
+    },
+    {
+      "page": "contracts/api/admin-system-workspace.md",
+      "sourcePaths": [
+        "src/octop/api/routers/admin.py",
+        "src/octop/api/routers/workspace.py",
+        "src/octop/api/routers/backup.py"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "INDEX.md"
+      ],
+      "usedBy": [
+        "contracts/error-codes.md",
+        "contracts/configuration.md"
+      ]
+    },
+    {
+      "page": "contracts/error-codes.md",
+      "sourcePaths": [
+        "src/octop/infra/errors.py",
+        "src/octop/api/app.py",
+        "src/octop/api/middleware/setup_lockdown.py",
+        "src/octop/launch.py",
+        "src/octop/infra/server.py",
+        "src/octop/config.py"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "integrations/index.md"
+      ],
+      "usedBy": [
+        "operations/runbook-and-observability.md",
+        "operations/pitfalls-and-adr.md"
+      ]
+    },
+    {
+      "page": "contracts/configuration.md",
+      "sourcePaths": [
+        "src/octop/config.py",
+        "src/octop/infra/app_config.py",
+        ".env.example",
+        "src/octop/infra/utils/paths.py",
+        "src/octop/infra/utils/ssrf_guard.py",
+        "src/octop/infra/skills/skillhub_common.py",
+        "src/octop/infra/market/http.py",
+        "deploy/docker/docker-compose.yml"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "operations/deployment-and-runtime.md",
+        "contracts/error-codes.md",
+        "integrations/downstream/oauth-mcp.md"
+      ]
+    },
+    {
+      "page": "operations/dev-and-test.md",
+      "sourcePaths": [
+        "Makefile",
+        "pyproject.toml",
+        "tests/conftest.py",
+        "tests/integration/conftest.py",
+        ".github/workflows/ci.yml",
+        "AGENTS.md",
+        "mise.toml",
+        ".pre-commit-config.yaml"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "architecture/dashboard-and-cli.md"
+      ],
+      "usedBy": [
+        "operations/deployment-and-runtime.md",
+        "contracts/configuration.md"
+      ]
+    },
+    {
+      "page": "operations/deployment-and-runtime.md",
+      "sourcePaths": [
+        "deploy/docker/Dockerfile",
+        "deploy/docker/docker-compose.yml",
+        "deploy/helm/octop/Chart.yaml",
+        "deploy/helm/octop/values.yaml",
+        ".dockerignore",
+        "Makefile",
+        "pyproject.toml",
+        "src/octop/launch.py",
+        "src/octop/config.py",
+        "AGENTS.md"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "contracts/configuration.md",
+        "operations/dev-and-test.md"
+      ],
+      "usedBy": [
+        "operations/runbook-and-observability.md",
+        "operations/boundary.md"
+      ]
+    },
+    {
+      "page": "operations/runbook-and-observability.md",
+      "sourcePaths": [
+        "src/octop/api/routers/admin.py",
+        "src/octop/api/routers/observability.py",
+        "src/octop/api/routers/health.py",
+        "src/octop/infra/server.py",
+        "src/octop/infra/metrics.py",
+        "src/octop/infra/app_config.py",
+        "src/octop/config.py",
+        "src/octop/launch.py"
+      ],
+      "dependsOn": [
+        "contracts/error-codes.md",
+        "operations/deployment-and-runtime.md"
+      ],
+      "usedBy": [
+        "operations/pitfalls-and-adr.md",
+        "contracts/configuration.md"
+      ]
+    },
+    {
+      "page": "operations/pitfalls-and-adr.md",
+      "sourcePaths": [
+        "AGENTS.md",
+        "docs/adr/001-single-process-model.md",
+        "docs/adr/002-database-backends.md",
+        "src/octop/infra/app_config.py",
+        "src/octop/api/app.py",
+        "src/octop/config.py",
+        "src/octop/api/routers/chat/routes.py",
+        "src/octop/infra/db/repos/connectors.py",
+        "src/octop/infra/agents/manager.py",
+        "src/octop/infra/users/permissions.py"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md",
+        "architecture/module-dep-matrix.md"
+      ],
+      "usedBy": [
+        "operations/boundary.md",
+        "operations/runbook-and-observability.md"
+      ]
+    },
+    {
+      "page": "operations/boundary.md",
+      "sourcePaths": [
+        "AGENTS.md",
+        "pyproject.toml",
+        "src/octop/infra/agents/manager.py",
+        "src/octop/api/app.py",
+        "src/octop/config.py",
+        "src/octop/infra/extensions.py",
+        "src/octop/infra/utils/paths.py",
+        "src/octop/infra/setup/tls/acme_issue.py",
+        "src/octop/infra/connectors/qcc.py"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "operations/pitfalls-and-adr.md",
+        "integrations/index.md"
+      ]
+    }
+  ],
+  "externalPages": [
+    {
+      "path": "apis/index.md",
+      "reason": "wally-init SOP 权威页，外部引用，不改写、不计入 pageOrder"
+    },
+    {
+      "path": "apis/_template.md",
+      "reason": "wally-init SOP 模板页，外部引用"
+    },
+    {
+      "path": "sqls/README.md",
+      "reason": "wally-init SOP 数据库文档，外部引用"
+    },
+    {
+      "path": "unittest/unittest.md",
+      "reason": "wally-init SOP 单测规范，外部引用"
+    },
+    {
+      "path": "integration_test/integration_test.md",
+      "reason": "wally-init SOP 集成测试规范，外部引用"
+    },
+    {
+      "path": "devops/env.md",
+      "reason": "wally-init SOP 开发环境文档，外部引用"
+    },
+    {
+      "path": "devops/test-env-deploy.md",
+      "reason": "wally-init SOP 测试环境部署文档，外部引用"
+    }
+  ],
+  "generationNotes": [
+    "integrations/index.md 原为 wally-init 预留的 thin 骨架（status: draft / origin: generated），按增量规则覆写为真实内容；非人工页，未跳过。",
+    "全仓 684 个入向端点、102 个环境变量、179 个 ErrorCode 已分别归档于 contracts/api/*、contracts/configuration.md、contracts/error-codes.md。",
+    "Mode B 单仓模式，repo_deps 为空；外部下游均为仓库外黑盒系统，登记于 integrations/index.md 与 operations/boundary.md。"
+  ],
+  "verification": {
+    "passed": true,
+    "unresolvedRefs": 0,
+    "truncatedPages": 0,
+    "duplicatePairs": 0,
+    "placeholderHits": 0,
+    "deadLinks": 0,
+    "unmappedSourceDirs": 0,
+    "inboundEndpoints": 684,
+    "downstreamContracts": 8,
+    "environmentVariables": 102,
+    "errorCodes": 179,
+    "mermaidDiagrams": 15,
+    "gates": {
+      "G1_header_human_and_meta": "PASS",
+      "G2_coverage_and_contracts": "PASS",
+      "G3_closure_and_anchoring": "PASS",
+      "G4_depth_dedup_and_lang": "PASS",
+      "G5_mermaid_safety": "PASS"
+    }
+  }
+}
