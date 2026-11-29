@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "deploy": {
+    "command": "docker compose -f deploy/docker/docker-compose.yml up -d",
+    "guide": "",
+    "verify": "",
+    "rollback": "",
+    "readiness": "pending",
+    "gaps": [
+      "No rollback command or procedure is defined; `octop backup` is only a backup/restore utility, not a rollback.",
+      "No post-deploy verification or health-check command is documented (README only instructs opening http://localhost:8088 manually).",
+      "No target deployment environment (host, cluster, namespace) and no deployment credential acquisition method (registry login, kubeconfig, secrets) are specified.",
+      "deploy/README.md is only an index; the sole concrete deploy command is the docker-compose quick-start, with no matching verify or rollback steps."
+    ]
+  },
+  "it": {
+    "command": "make test",
+    "guide": "",
+    "success_criteria": "CI (.github/workflows/ci.yml) must pass: make lint, make typecheck, make test (pytest -m \"not live\"), dashboard `npx tsc -b` + `npm test`, wheel install verified by `octop --help`, helm lint/template, and Windows tests. Live/integration tests (`make test-live`, pytest -m live) require GitHub Actions secrets (LIVE_*) injected as env vars and auto-skip when absent. `make all` / `make check-all` is the documented ship bar before merge.",
+    "readiness": "ready",
+    "gaps": []
+  }
+}
