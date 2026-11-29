@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "deploy": {
+    "command": "docker compose -f deploy/docker/docker-compose.yml up -d",
+    "guide": "",
+    "verify": "",
+    "rollback": "",
+    "readiness": "pending",
+    "gaps": [
+      "No rollback command or rollback procedure exists in the candidate files.",
+      "No executable post-deploy verify command is documented; README.md only gives a manual check (open http://localhost:8088).",
+      "No concrete deploy target environment (host, cluster, or staging/production designation) is defined; docker compose only targets a local Docker host.",
+      "No deploy-access credential acquisition is documented; OCTOP_DEFAULT_PASSWORD is first-run application bootstrap, not deployment access.",
+      "deploy/README.md is only a directory pointer to docker/ and helm/ READMEs, which are not among the candidate files."
+    ]
+  },
+  "it": {
+    "command": "make test PYTEST_JOBS=logical",
+    "guide": "",
+    "success_criteria": "All GitHub Actions CI jobs pass on the pull request (quality, dashboard, command-install, helm, test-windows) and the make all ship bar (format-all + lint + typecheck + test) is green. Live tests run in the live-tests job using LIVE_* GitHub Secrets and auto-skip when credentials are absent.",
+    "readiness": "ready",
+    "gaps": []
+  }
+}
