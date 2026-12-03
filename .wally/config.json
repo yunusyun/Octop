@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build": {
+    "command": "make build",
+    "guide": "",
+    "verify": "make all (ship bar: format-all + lint + typecheck + test); CI: make lint, make typecheck, make test PYTEST_JOBS=logical, uv build --wheel, octop --help",
+    "rollback": ""
+  },
+  "it": {
+    "command": "make test (CI: make test PYTEST_JOBS=logical); live integration: make test-live",
+    "guide": "",
+    "success_criteria": ""
+  },
+  "readiness": "pending",
+  "gaps": [
+    "Build: no rollback command or rollback procedure is documented in the reviewed candidate files.",
+    "Build: no deployment target environment or credential acquisition method is documented in the reviewed candidate files; deploy/README.md only links to docker/ and helm/octop/ READMEs, which were not provided.",
+    "IT: no explicit integration-test acceptance or success criteria is documented in the reviewed candidate files.",
+    "IT: no dedicated integration-test target environment is documented; CI runs on pull_request with GitHub-hosted runners only."
+  ]
+}
